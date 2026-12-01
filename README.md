@@ -44,16 +44,41 @@ The goal is to explore how backend systems can preserve correctness when multipl
 
 **Focus:** Java · Spring Boot · PostgreSQL · Apache Kafka · Transactions · Concurrency · Idempotency · Docker
 
+### [Mantle AI](https://github.com/MohammadAnas-07/MantleAI)
+
+**When one LLM hits its limit mid-task, the next one shouldn't start from zero.**
+
+A local, open-source workspace for building software with several LLMs, using your own API keys.
+
+Mantle keeps a project's requirements, decisions, tasks, a rolling conversation summary, and the indexed code in a local database, so you can switch models mid-conversation and the next one picks up where the last one stopped. It indexes a local folder for hybrid code search, and answers cite the `path:lines` they used. Every model call goes through one gateway that logs usage, and a context builder fits each prompt into the target model's token budget.
+
+**Focus:** Python · FastAPI · PostgreSQL · pgvector · RAG · LangGraph · LiteLLM · React · TypeScript · Docker
+
+[Live site](https://mohammadanas-07.github.io/MantleAI/)
+
+### [EyesClose](https://github.com/MohammadAnas-07/EyesClose)
+
+**After a death in the family, closing accounts shouldn't mean guessing what to do next.**
+
+A free website that helps families in India close or claim a person's accounts after they die: mobile numbers, bank accounts, UPI apps, email and social accounts, provident fund, pension, insurance, and more.
+
+Families answer about ten short questions and get a checklist of only the steps that apply, each with who to contact and a link to the official source. Letters are made as PDFs in the browser. The form, checklist, and letters never send data off the device, and lint rules block network calls in that code.
+
+**Focus:** TypeScript · React · Vite · Tailwind CSS · Node.js · PostgreSQL · Vercel · Vitest
+
+[Live site](https://eyesclose.vercel.app)
+
 ---
 
 ## What I work with
 
 | Area | Technologies |
 |---|---|
-| Languages | Java, JavaScript, SQL, HTML, CSS, OOPS |
-| Libraries/Frameworks | Spring Boot, React.js, Node.js, Express.js, REST APIs, TailwindCSS |
-| Databases & Messaging | PostgreSQL, MySQL, Apache Kafka, Redis |
-| Tools & Infrastructure | Git, GitHub, Docker |
+| Languages | Java, Python, TypeScript, JavaScript, SQL, HTML, CSS, OOPS |
+| Libraries/Frameworks | Spring Boot, FastAPI, React.js, Node.js, Express.js, REST APIs, TailwindCSS |
+| Databases & Messaging | PostgreSQL, pgvector, MySQL, Apache Kafka, Redis |
+| AI & LLMs | RAG, LangGraph, LiteLLM, OpenAI API, Gemini API |
+| Tools & Infrastructure | Git, GitHub, GitHub Actions, Docker, Vercel |
 
 I choose technologies based on the problem I'm trying to solve and the concepts I want to understand more deeply.
 
